@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local preview / temp
+*.log
+__pycache__/
+*.pyc
+
+# Build artifacts (deployment zips are generated, not committed)
+*.zip
