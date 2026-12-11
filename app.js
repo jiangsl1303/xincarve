@@ -89,11 +89,24 @@
     }).join('');
     var notes = p.notes ? '<ul style="margin:0 0 22px;padding-left:18px;color:var(--muted);font-size:13.5px">' +
       p.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '';
+    // 视频区：有素材显示播放器，缺素材显示占位
+    var videoHtml = '';
+    if (p.video) {
+      videoHtml = '<div class="modal-video-wrap">' +
+        '<div class="video-label"><span class="play-ico">▶</span> Usage Video <span class="video-hint">— Watch it in action</span></div>' +
+        '<video class="modal-video" controls playsinline preload="metadata" ' +
+        'poster="' + (p.videoPoster ? p.videoPoster : '') + '" src="' + p.video + '"></video></div>';
+    } else {
+      videoHtml = '<div class="modal-video-empty">' +
+        '<div class="empty-ico">▶</div><div>Usage video coming soon</div>' +
+        '<span>Video material for this series is being prepared.</span></div>';
+    }
     $('modalBody').innerHTML =
       '<h2>' + esc(p.name) + ' <span style="font-size:13px;color:var(--muted);font-weight:600">· Series ' + p.series + '</span></h2>' +
       '<p class="modal-desc">' + esc(p.desc) + '</p>' +
       '<div class="modal-thumb"><img id="modalMainImg" src="' + base + p.images[0] + '" alt="' + esc(p.name) + '"></div>' +
       '<div class="thumb-strip">' + thumbs + '</div>' +
+      videoHtml +
       '<h3 style="font-size:16px;color:var(--navy);margin-bottom:10px">Specifications</h3>' + specTable(p.specs) + notes +
       '<div class="modal-actions"><button class="btn btn-primary" onclick="window.XCQuote(\'' + p.id + '\')">Get a Quote</button>' +
       '<a class="btn btn-wa" href="' + waLink + '" target="_blank">Ask on WhatsApp</a></div>';
@@ -107,7 +120,12 @@
     $('modalOverlay').classList.add('show');
     document.body.style.overflow = 'hidden';
   };
-  function closeModal() { $('modalOverlay').classList.remove('show'); document.body.style.overflow = ''; }
+  function closeModal() {
+    var v = document.querySelector('.modal-video');
+    if (v) { try { v.pause(); v.currentTime = 0; } catch (e) {} }
+    $('modalOverlay').classList.remove('show');
+    document.body.style.overflow = '';
+  }
   $('modalClose').addEventListener('click', closeModal);
   $('modalOverlay').addEventListener('click', function (e) { if (e.target === $('modalOverlay')) closeModal(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
@@ -168,4 +186,14 @@
   } else {
     Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function (el) { el.classList.add('in'); });
   }
+
+  /* ---------- Deep link: #product/<id> opens the detail modal ---------- */
+  function openFromHash() {
+    if (location.hash.indexOf('#product/') !== 0) return;
+    var pid = decodeURIComponent(location.hash.slice('#product/'.length));
+    var found = products.filter(function (p) { return p.id === pid; })[0];
+    if (found) window.XCOpenModal(pid);
+  }
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
 })();
