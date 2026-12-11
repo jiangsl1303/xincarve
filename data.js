@@ -117,7 +117,10 @@ window.SITE_DATA = {
       ],
       "notes": [
         "Twin-head: D3 extended-handle (flat surface) / H3 shock-absorbing (vertical surface)"
-      ]
+      ],
+      "video": "assets/videos/pneumatic-hammers.mp4",
+      "videoPoster": "assets/videos/pneumatic-hammers-poster.jpg",
+      "videoSource": "强力仕气动锤 双头16-9.mp4"
     },
     {
       "id": "pneumatic-carvers",
@@ -146,7 +149,10 @@ window.SITE_DATA = {
           "item": "Tapping Hammer AM2",
           "value": "Stroke 11mm | 0-5500 bpm | ~60kg impact | 0.5-0.6MPa | 0.18 m³/min | 1.05kg"
         }
-      ]
+      ],
+      "video": "assets/videos/pneumatic-carvers.mp4",
+      "videoPoster": "assets/videos/pneumatic-carvers-poster.jpg",
+      "videoSource": "气动雕刻机.mp4"
     },
     {
       "id": "slab-carts",
@@ -204,7 +210,10 @@ window.SITE_DATA = {
           "slot": "120×600mm",
           "weight": "21kg"
         }
-      ]
+      ],
+      "video": "assets/videos/slab-carts.mp4",
+      "videoPoster": "assets/videos/slab-carts-poster.jpg",
+      "videoSource": "加重型 四轮搬运车.mp4"
     },
     {
       "id": "slab-turners",
@@ -230,7 +239,10 @@ window.SITE_DATA = {
           "item": "Structure",
           "value": "Tight woven sling, reinforced fasteners, thickened pulley, manganese steel plate, adjustment holes"
         }
-      ]
+      ],
+      "video": "assets/videos/slab-turners.mp4",
+      "videoPoster": "assets/videos/slab-turners-poster.jpg",
+      "videoSource": "板材翻石器.mp4"
     },
     {
       "id": "stone-clamps",
@@ -275,7 +287,10 @@ window.SITE_DATA = {
       "notes": [
         "Material: alloy steel | Pads: PU/rubber anti-scratch",
         "Full range 4\"-47\" (12 sizes) available"
-      ]
+      ],
+      "video": "assets/videos/stone-clamps.mp4",
+      "videoPoster": "assets/videos/stone-clamps-poster.jpg",
+      "videoSource": "石材吊装夹具 双杆式夹持路沿石.mp4"
     },
     {
       "id": "slab-lifters",
@@ -306,7 +321,10 @@ window.SITE_DATA = {
           "item": "Portable Lifter 150mm",
           "value": "100kg/pair | 2.2kg/pair"
         }
-      ]
+      ],
+      "video": "assets/videos/slab-lifters.mp4",
+      "videoPoster": "assets/videos/slab-lifters-poster.jpg",
+      "videoSource": "双人魔力夹16-9.mp4"
     },
     {
       "id": "pipe-clamps",
@@ -330,7 +348,10 @@ window.SITE_DATA = {
           "item": "Application",
           "value": "PE / PPR / PVC / PP pipes"
         }
-      ]
+      ],
+      "video": "assets/videos/pipe-clamps.mp4",
+      "videoPoster": "assets/videos/pipe-clamps-poster.jpg",
+      "videoSource": "止水止气水管夹阻断夹具 16-9.mp4"
     },
     {
       "id": "f-clamps",
@@ -360,7 +381,10 @@ window.SITE_DATA = {
           "item": "Weight",
           "value": "3.5-5.4kg per clamp"
         }
-      ]
+      ],
+      "video": "",
+      "videoPoster": "",
+      "videoSource": ""
     },
     {
       "id": "forklift-lifters",
@@ -405,7 +429,10 @@ window.SITE_DATA = {
       ],
       "notes": [
         "Manganese steel lift plate 3-5t, 3-second installation"
-      ]
+      ],
+      "video": "assets/videos/forklift-lifters.mp4",
+      "videoPoster": "assets/videos/forklift-lifters-poster.jpg",
+      "videoSource": "叉车吊具吊板.mp4"
     },
     {
       "id": "vibration-levelers",
@@ -423,7 +450,10 @@ window.SITE_DATA = {
           "item": "Type",
           "value": "Electric hammer attachment"
         }
-      ]
+      ],
+      "video": "assets/videos/vibration-levelers.mp4",
+      "videoPoster": "assets/videos/vibration-levelers-poster.jpg",
+      "videoSource": "VID_20250918_100327.mp4"
     },
     {
       "id": "alloy-chisels",
@@ -445,7 +475,10 @@ window.SITE_DATA = {
           "item": "Material",
           "value": "High-hardness alloy"
         }
-      ]
+      ],
+      "video": "assets/videos/alloy-chisels.mp4",
+      "videoPoster": "assets/videos/alloy-chisels-poster.jpg",
+      "videoSource": "气动雕刻机合金凿毛头.mp4"
     },
     {
       "id": "grinder-adapters",
@@ -480,7 +513,10 @@ window.SITE_DATA = {
           "item": "Connecting shafts",
           "value": "M10 / M14"
         }
-      ]
+      ],
+      "video": "assets/videos/grinder-adapters.mp4",
+      "videoPoster": "assets/videos/grinder-adapters-poster.jpg",
+      "videoSource": "加长杆-总-配乐.mp4"
     }
   ],
   "imageBase": "assets/products/"
