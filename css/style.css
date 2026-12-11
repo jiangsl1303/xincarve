@@ -385,6 +385,15 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 .modal-thumb svg { width: 90px; height: 90px; }
 .modal h2 { font-size: 23px; color: var(--navy); margin-bottom: 8px; }
 .modal .modal-desc { font-size: 14.5px; color: var(--muted); margin-bottom: 20px; }
+.modal-video-wrap { margin: 4px 0 24px; }
+.video-label { font-size: 14px; font-weight: 800; color: var(--navy); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+.video-label .play-ico { display: inline-flex; width: 22px; height: 22px; align-items: center; justify-content: center; background: #f59e0b; color: #0a2540; border-radius: 50%; font-size: 10px; padding-left: 2px; }
+.video-label .video-hint { font-size: 12px; font-weight: 500; color: var(--muted); }
+.modal-video { width: 100%; max-height: 380px; display: block; background: #0a2540; border-radius: 12px; object-fit: contain; }
+.modal-video-empty { margin: 4px 0 24px; border: 1.5px dashed var(--line); border-radius: 12px; padding: 22px; text-align: center; color: var(--muted); }
+.modal-video-empty .empty-ico { display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center; background: var(--bg-2); border-radius: 50%; font-size: 13px; color: #94a3b8; margin-bottom: 8px; padding-left: 2px; }
+.modal-video-empty div { font-weight: 700; color: var(--navy); font-size: 14px; }
+.modal-video-empty span { font-size: 12px; }
 .spec-table { width: 100%; border-collapse: collapse; margin-bottom: 24px; font-size: 14px; }
 .spec-table td { padding: 10px 14px; border-bottom: 1px solid var(--line); }
 .spec-table td:first-child { font-weight: 700; color: var(--navy); width: 38%; }
