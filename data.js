@@ -1,13 +1,17 @@
 window.SITE_DATA = {
   "config": {
-    "whatsapp": "8613800000000",
-    "whatsappDisplay": "+86 138 0000 0000",
+    "whatsapp": "8617750092637",
+    "whatsappDisplay": "+86 177 5009 2637",
     "email": "1303294873@qq.com",
     "formEndpoint": "https://formsubmit.co/1303294873@qq.com",
     "company": "Huian Huangtang Shunxing Machinery Factory",
     "address": "Huangtang, Hui'an, Quanzhou, Fujian 362000, China",
     "paymentLink": "",
-    "isDemo": true
+    "isDemo": false,
+    "youtube": "https://youtube.com/@stoneengravingtools?si=KRTuIvaCWqj-MkC0",
+    "instagram": "https://www.instagram.com/stonetechsourcingchina/",
+    "whatsappQr": "assets/qr/whatsapp-stonetech.png",
+    "instagramQr": "assets/qr/instagram-stonetechsourcingchina.png"
   },
   "brand": {
     "name": "XinCarve",
