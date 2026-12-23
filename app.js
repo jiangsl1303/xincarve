@@ -34,6 +34,16 @@
   ['ctaWhatsapp', 'sideWhatsapp', 'footerWa', 'waFloat'].forEach(function (id) {
     var el = $(id); if (el) { el.href = waLink; if (id === 'waFloat') el.target = '_blank'; }
   });
+  // 二维码与社交媒体
+  if ($('qrWhatsapp') && cfg.whatsappQr) $('qrWhatsapp').src = cfg.whatsappQr;
+  if ($('qrInstagram') && cfg.instagramQr) $('qrInstagram').src = cfg.instagramQr;
+  [['linkYoutube', 'footerYoutube', cfg.youtube], ['linkInstagram', 'footerInstagram', cfg.instagram]].forEach(function (tuple) {
+    tuple.slice(0, 2).forEach(function (id) {
+      var el = $(id);
+      if (el && tuple[2]) { el.href = tuple[2]; el.style.display = ''; }
+      else if (el) { el.style.display = 'none'; }
+    });
+  });
   if (cfg.isDemo === false) { var dn = $('demoNotice'); if (dn) dn.style.display = 'none'; }
 
   /* ---------- Product rendering ---------- */
