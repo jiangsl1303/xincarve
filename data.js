@@ -5,7 +5,7 @@ window.SITE_DATA = {
     "email": "1303294873@qq.com",
     "formEndpoint": "https://formsubmit.co/1303294873@qq.com",
     "company": "Huian Huangtang Shunxing Machinery Factory",
-    "address": "Huangtang, Hui'an, Quanzhou, Fujian 362000, China",
+    "address": "Shunxing Machinery Factory, Huangtang, Hui'an, Quanzhou, Fujian 362000, China",
     "paymentLink": "",
     "isDemo": false,
     "youtube": "https://youtube.com/@stoneengravingtools?si=KRTuIvaCWqj-MkC0",
